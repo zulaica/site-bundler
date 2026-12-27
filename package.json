@@ -33,9 +33,9 @@
   },
   "homepage": "https://github.com/zulaica/site-bundler#readme",
   "dependencies": {
-    "@babel/core": "8.0.6",
-    "@babel/parser": "8.0.6",
-    "@babel/preset-env": "8.0.6",
+    "@babel/core": "8.1.9",
+    "@babel/parser": "8.1.9",
+    "@babel/preset-env": "8.1.5",
     "commander": "15.0.0",
     "cssnano": "8.0.2",
     "cssnano-preset-advanced": "8.0.2",
