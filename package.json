@@ -39,7 +39,7 @@
     "commander": "15.1.0",
     "cssnano": "8.0.2",
     "cssnano-preset-advanced": "8.0.2",
-    "htmlnano": "3.4.0",
+    "htmlnano": "3.8.0",
     "postcss": "8.5.20",
     "postcss-import": "16.1.1",
     "postcss-preset-env": "11.3.2",
