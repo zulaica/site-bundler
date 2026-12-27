@@ -36,7 +36,7 @@
     "@babel/core": "8.1.9",
     "@babel/parser": "8.1.9",
     "@babel/preset-env": "8.1.5",
-    "commander": "15.0.0",
+    "commander": "15.1.0",
     "cssnano": "8.0.2",
     "cssnano-preset-advanced": "8.0.2",
     "htmlnano": "3.4.0",
